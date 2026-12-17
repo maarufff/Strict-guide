@@ -1,0 +1,2 @@
+# Strict-guide
+Help muslims
